@@ -42,7 +42,7 @@ OC.L10N.register(
     "Delete secret" : "Geheimnis löschen",
     "Your secret is stored end-to-end encrypted on the server. It can only be decrypted by someone who has been given the link. Once retrieved successfully, the secret will be deleted on the server" : "Dein Geheimnis wird Ende-zu-Ende verschlüsselt auf dem Server gespeichert. Es kann nur von jemandem entschlüsselt werden, der den Link erhalten hat. Nach erfolgreichem Abruf wird das Geheimnis auf dem Server gelöscht",
     "Create a secret to get started" : "Erstelle ein Geheimnis, um loszulegen",
-    "Secrets is only available when visiting Nextcloud at an encrypted (https) address." : "„Secrets“ ist nur verfügbar, wenn Nextcloud über eine verschlüsselte (https) Adresse aufgerufen wird.",
+    "Secrets is only available when visiting Nextcloud at an encrypted (https) address." : "\"Secrets\" ist nur verfügbar, wenn Nextcloud über eine verschlüsselte (https) Adresse aufgerufen wird.",
     "Could not decrypt secret" : "Geheimnis konnte nicht entschlüsselt werden",
     "Are you sure you want to leave the page? You will not be able to retrieve the secret again." : "Diese Seite verlassen? Du kannst das Geheimnis danach nicht erneut abrufen.",
     "The following secret has been shared with you securely:" : "Das folgende Geheimnis wurde dir auf sicherem Weg mitgeteilt:",
