@@ -59,7 +59,7 @@ OC.L10N.register(
     "Go to secret" : "Zum Geheimnis wechseln",
     "Securely share data with anyone. All data is end-to-end encrypted by the user and will be deleted once retrieved successfully" : "Teilen Sie Daten sicher mit jedem. Alle Daten werden vom Benutzer Ende-zu-Ende verschlüsselt und nach erfolgreichem Abruf gelöscht.",
     "New Secret" : "Neues Geheimnis",
-    "Share Link" : "Freigabelink",
+    "Share Link" : "Freigabe-Link",
     "password protected" : "Passwortgeschützt",
     "Copy Secret Link" : "Geheimen Link kopieren",
     "share password (optional)" : "Passwort teilen (Optional)",
