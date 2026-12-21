@@ -44,7 +44,7 @@
     "Could not decrypt secret" : "Det gick inte att dekryptera hemligheten",
     "Are you sure you want to leave the page? You will not be able to retrieve the secret again." : "Är du säker på att du vill lämna sidan? Du kommer inte att kunna hämta hemligheten igen.",
     "The following secret has been shared with you securely:" : "Följande hemlighet har delats med dig på ett säkert sätt:",
-    "Please make sure you have copied and stored the secret before closing this page! It is now deleted on the server." : "Se till att du har kopierat och lagrat hemligheten innan du stänger sidan! Den har nu tagits bort från servern.",
+    "Please make sure you have copied and stored the secret before closing this page! It is now deleted on the server." : "Se till att du har kopierat och sparat hemligheten innan du stänger sidan! Den har nu raderats från servern.",
     "Retrieving secret…" : "Hämtar hemligheten …",
     "Error loading secret. Is your link correct?" : "Det gick inte att läsa in hemligheten. Är länken korrekt?",
     "Revealing will delete the secret from the server. You will not be able to retrieve it again." : "När hemligheten visas tas den bort från servern och kan inte hämtas igen.",
