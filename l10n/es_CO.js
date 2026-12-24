@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Save" : "Guardar",
     "never" : "nunca",
+    "Download" : "Descargar",
     "This share is password-protected" : "Este elemento compartido está protegido con una contraseña",
     "Password" : "Contraseña",
     "Share Link" : "Compartir Liga"
