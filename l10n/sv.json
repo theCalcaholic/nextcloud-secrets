@@ -55,7 +55,7 @@
     "Password" : "Lösenord",
     "This path has changed. Redirecting you to the new location. If this doesn't work, click the following link:" : "Sökvägen har ändrats. Du omdirigeras till den nya platsen. Klicka på följande länk om omdirigeringen inte fungerar:",
     "Go to secret" : "Gå till hemligheten",
-    "Securely share data with anyone. All data is end-to-end encrypted by the user and will be deleted once retrieved successfully" : "Dela data säkert med vem som helst. All data ände-till-ände-krypteras av användaren och tas bort när den har hämtats.",
+    "Securely share data with anyone. All data is end-to-end encrypted by the user and will be deleted once retrieved successfully" : "Dela data säkert med vem som helst. Alla data totalsträckskrypteras av användaren och tas bort när de har hämtats.",
     "New Secret" : "Ny hemlighet",
     "Share Link" : "Delningslänk",
     "password protected" : "lösenordsskyddad",
