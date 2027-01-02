@@ -21,7 +21,7 @@ OC.L10N.register(
     "has access password" : "設有存取密碼",
     "no access password" : "沒有存取密碼",
     "Share Link:" : "分享連結︰",
-    "Copy to Clipboard" : "複製到剪貼板",
+    "Copy to Clipboard" : "複製到剪貼簿",
     "Copy the secret to the clipboard" : "將秘密複製到剪貼簿",
     "Download" : "下載",
     "Download the secret as a file" : "將秘密下載為檔案",
@@ -63,7 +63,7 @@ OC.L10N.register(
     "password protected" : "密碼保護",
     "Copy Secret Link" : "複製密鑰連結",
     "share password (optional)" : "分享密碼（非強制的）",
-    "Copy the secret's content to the clipboard" : "將密鑰的內容複製到剪貼板",
+    "Copy the secret's content to the clipboard" : "將密鑰的內容複製到剪貼簿",
     "Download the secret's content as a file" : "將密鑰的內容下載為文件",
     "Retrieving secret..." : "正在擷取密鑰 ..."
 },
